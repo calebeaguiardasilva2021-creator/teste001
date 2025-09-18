@@ -1,0 +1,1 @@
+print("sei que erri e to aqui pra te perdir perdão cabeça branca corção na mão desejo pegando fogo a porta vai ta sempre aberta amor o seu olharvai dar uma festa amor")
